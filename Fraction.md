@@ -14,7 +14,7 @@ A continuación se detallan las tareas a realizar:
    * Asegurarse de tener creado un objeto de tipo `Fraction` llamado `propiaFraction` al comienzo del test que sea cumpla la condición de fracción propia.
    * Comprobará que el método devuelve `true`.
 
-4. Crear un nuevo tres en `FraccionTest`
+4. Crear un nuevo test en `FraccionTest`
    * Nombre: `testIsImpropia` 
    * Asegurarse de tener creado un objeto de tipo `Fraction` llamado `impropiaFraction` al comienzo del test que sea cumpla la condición de fracción impropia.
    * Comprobará que el método devuelve `true`.
