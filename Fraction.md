@@ -22,7 +22,8 @@ A continuación se detallan las tareas a realizar:
 ## isEquivalente
 1. Crear un nuevo método nuevo:
    * Nombre del método: `isEquivalent`
-   * Función: Devuelve `true` si dos fracciones son equivalentes. NOTA: Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios.
+   * Variables de entrada: recibe una variable `fraction` de tipo `Fraction`. 
+   * Función: Devuelve `true` si la fracción que recibe como parámetro es equivalente a la almacenada en el propio objeto. NOTA: Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios.
 
 2. Crear un nuevo test en `FraccionTest`
    * Nombre: `testIsEquivalent`
