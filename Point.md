@@ -1,7 +1,7 @@
 Actualmente la clase point maneja dos coordenadas, `x`e `y` de tipo Integer.
 
 A continuación se detallan las tareas a realizar:
-## Poder modificar las coordenadas
+## Modificar las coordenadas
 1. Añadir un nuevo método para la coordenada `x`
    * **Nombre de método:** `setX`.
    * **Parámetros de entrada:** `x` (tipo Integer).
