@@ -25,7 +25,7 @@ A continuación se detallan las tareas a realizar:
    * **Objetivo:** Comprobar si una fracción es impropia.
    * **Comprobación:** Comprobar si devuelve `true` en el caso de que la fracción es impropia y `false` en el caso contrario. 
 
-## isEquivalente
+## isEquivalent
 1. Crear un nuevo método nuevo:
    * **Nombre del método:** `isEquivalent`
    * **Parámetros de entrada:** Recibe un parámetro con nombre `fraction` de tipo `Fraction`. 
