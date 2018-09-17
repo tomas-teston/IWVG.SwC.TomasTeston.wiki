@@ -11,5 +11,5 @@ A continuación se detallan las tareas a realizar:
 2. Crear el test `testValuePosition`
    * **Prerrequisitos:** Asegurarse de tener creado un objeto de tipo `DecimalCollection` llamado `decimalCollection` al comienzo del test.
    * **Objetivo:** Comprobar que el valor situado en una posición de la colección es la esperada.
-   * **Función:** Utilizar el método `valuePosition` para comprobar que el valor esperado es el correcto.
+   * **Comprobación:** Utilizar el método `valuePosition` para comprobar que el valor esperado es el correcto.
 
