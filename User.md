@@ -5,7 +5,7 @@ A continuación se detallan las tareas a realizar:
 1. Añadir un nuevo método:
    * **Nombre de método:** `nameToUpperCase`.
    * Parámetros de entrada: Ninguno.
-   * Función: Recogerá el nombre almacenado en la variable `name` y lo pasará a mayúsculas.
+   * Función: Recogerá el nombre almacenado en la variable de clase `name` y lo pasará a mayúsculas.
    * Devuelve: vacío (void).
 
 2. Crear el test `testNameToUpperCase`
