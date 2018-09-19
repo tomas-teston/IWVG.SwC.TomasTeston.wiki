@@ -34,6 +34,6 @@ A continuación se detallan las tareas a realizar:
 
 2. Crear un nuevo test `testIsEquivalent` en `FraccionTest`
    * **Prerrequisitos:** Asegurarse de tener creado dos objetos de tipo `Fraction` llamados `fraction` y `equivalentFraction` al comienzo del test que sea cumpla la condición de que ambas sean equivalentes.
-   * **Objetivo:** Comprobar si una fracción es equivalente a otra.
+   * **Objetivo:** Comprobar que la fracción `Fraction` y `equivalentFraction` son equivalentes.
    * **Comprobación:** Devuelve `true` en el caso de que las fracciones sean equivalentes, y `false` en caso contrario.
 
